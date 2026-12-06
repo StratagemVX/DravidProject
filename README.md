@@ -6,6 +6,8 @@
 
 ---
 
+[View screenshots](#14-user-guide--screenshots) · [Run locally](#20-installation-development--deployment) · [Try the walkthrough](#23-evaluator-walkthrough--5-minute-demo-script)
+
 ## Table of Contents
 
 1. [Executive Summary](#1-executive-summary)
@@ -103,6 +105,8 @@ Not applicable — static/UI presentation project without numerical optimization
 Hovering or tapping the card rotates `.front` to reveal `.text-container`.
 
 ## 14. User Guide & Screenshots
+
+Open `index.html` to see the closed card. On a pointer-equipped device, hover over the cover to reveal the greeting, then move the pointer away to close it.
 
 ### Desktop View (`1440×900`)
 ![DravidProject Desktop Overview](docs/screenshots/overview-desktop.png)
